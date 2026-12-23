@@ -64,6 +64,7 @@ See [Editorial neutrality](CONTRIBUTING.md#7-editorial-neutrality).
 - [sphinx-needs](https://github.com/useblocks/sphinx-needs) - Sphinx extension for managing, linking, and filtering needs and requirements in docs `textual` `other-tool` `tool` (2026).
 - [CAIRIS](https://github.com/cairis-platform/cairis) - Platform for modeling requirements together with the security properties they shape `model-based` `other-tool` `tool` (2023).
 - [StrictDoc](https://github.com/strictdoc-project/strictdoc) - Requirements and documentation tool with ReqIF support and traceability `textual` `other-tool` `tool` (2026).
+- [TraceSpec](https://github.com/knrl/tracespec) - Claude Code skill and command-line checker that link each requirement to its tests and code and report drift `textual` `other-tool` `tool` (2026).
 
 ## Commercial tools
 
